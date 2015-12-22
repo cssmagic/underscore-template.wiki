@@ -1,6 +1,6 @@
 * [API Documentation](https://github.com/cssmagic/underscore-template/issues/5) (Zh)
     * JavaScript API
-        * `template.define()`
+        * `template.add()`
         * `template.render()`
 
 * FAQ (Zh)
